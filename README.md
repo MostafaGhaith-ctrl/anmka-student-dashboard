@@ -8,7 +8,7 @@ repository takes one screen of it — the student home — and rebuilds the inte
 typed, component-based React app: same right-to-left Arabic layout, same dark-purple
 identity, rebuilt structure underneath.
 
-**Live demo:** https://anmka-dashboard.pages.dev (deployed on Cloudflare Pages)
+**Live demo:** https://mostafaghaith-ctrl.github.io/anmka-student-dashboard/ (published with GitHub Pages from `docs/`)
 
 ## What's in the screen
 
