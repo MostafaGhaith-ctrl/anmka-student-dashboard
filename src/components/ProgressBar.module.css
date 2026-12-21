@@ -1,0 +1,26 @@
+.track {
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(270deg, #6d4bff, #b9a6ff);
+  transition: width 0.35s ease;
+}
+
+.ok .fill {
+  background: linear-gradient(270deg, #1fa97a, #3ddc97);
+}
+
+.warn .fill {
+  background: linear-gradient(270deg, #c98a1f, #f5b544);
+}
+
+.muted .fill {
+  background: rgba(160, 157, 194, 0.4);
+}

@@ -1,0 +1,83 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(520px 180px at 100% 0%, rgba(139, 108, 255, 0.24), transparent 70%),
+    var(--card);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.pill[data-state='active'] {
+  background: rgba(61, 220, 151, 0.14);
+  color: var(--ok);
+}
+
+.pill[data-state='expiring'] {
+  background: rgba(245, 181, 68, 0.16);
+  color: var(--warn);
+}
+
+.pill[data-state='expired'] {
+  background: rgba(255, 123, 123, 0.16);
+  color: var(--bad);
+}
+
+.plan {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.title {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.8;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.cta {
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8b6cff, #6d4bff);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.cta:hover {
+  filter: brightness(1.08);
+}

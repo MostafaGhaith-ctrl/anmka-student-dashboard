@@ -1,0 +1,26 @@
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  border: 1px dashed rgba(139, 108, 255, 0.55);
+  background: rgba(139, 108, 255, 0.08);
+  color: #ded9ff;
+  font-size: 12.5px;
+}
+
+.banner strong {
+  color: #fff;
+}
+
+.icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9px;
+  background: rgba(139, 108, 255, 0.18);
+  color: var(--accent-soft);
+}
